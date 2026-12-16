@@ -1,0 +1,142 @@
+{
+  "01_tray": {
+    "mm": [
+      108.0,
+      108.0,
+      20.0
+    ],
+    "volume": 63585.084,
+    "faces": 4340,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 3.948798621422611e-08,
+    "bed_mm2": 10962.0534
+  },
+  "02_retainer": {
+    "mm": [
+      104.0,
+      104.0,
+      4.0
+    ],
+    "volume": 24338.32862,
+    "faces": 6676,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 7.310277578653768e-05,
+    "bed_mm2": 6666.89
+  },
+  "03_metal_hub": {
+    "mm": [
+      32.0,
+      32.0,
+      19.0
+    ],
+    "volume": 14531.35646,
+    "faces": 1738,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 0.00018126295554152052,
+    "bed_mm2": 783.325
+  },
+  "04_deck": {
+    "mm": [
+      92.0,
+      92.0,
+      5.0
+    ],
+    "volume": 27600.24327,
+    "faces": 3976,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 0.0014418343180295778,
+    "bed_mm2": 5525.3628
+  },
+  "05_idler": {
+    "mm": [
+      15.0,
+      26.0,
+      54.0
+    ],
+    "volume": 5780.22803,
+    "faces": 716,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 0.01098485856255138,
+    "bed_mm2": 364.4441
+  },
+  "06_servo": {
+    "mm": [
+      18.5,
+      38.5,
+      55.0
+    ],
+    "volume": 7918.39512,
+    "faces": 776,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 0.015155692119151354,
+    "bed_mm2": 683.1741
+  },
+  "07_cradle": {
+    "mm": [
+      43.0,
+      22.0,
+      14.5
+    ],
+    "volume": 3653.21876,
+    "faces": 1128,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 2.1939740690868348e-08,
+    "bed_mm2": 703.3609
+  },
+  "08_spacer": {
+    "mm": [
+      4.4,
+      4.4,
+      4.5
+    ],
+    "volume": 29.88739,
+    "faces": 512,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 0.04447526601046192,
+    "bed_mm2": 6.6416
+  },
+  "09_coupon": {
+    "mm": [
+      50.0,
+      26.0,
+      3.0
+    ],
+    "volume": 3626.58306,
+    "faces": 1198,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 0.005725503478942073,
+    "bed_mm2": 1208.861
+  },
+  "10_follower_metal": {
+    "mm": [
+      6.8,
+      6.8,
+      10.0
+    ],
+    "volume": 126.83049,
+    "faces": 764,
+    "bad_edges": 0,
+    "crossings": 0,
+    "shells": 1,
+    "min_area": 0.0006862069500943591,
+    "bed_mm2": 7.0484
+  }
+}

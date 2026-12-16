@@ -1,0 +1,39 @@
+{
+  "cable": {
+    "yaw_samples": 361,
+    "analytic": 222.70401255447644,
+    "chord_range": [
+      222.69186763822233,
+      222.69389431916528
+    ],
+    "variation": 0.0020266809429472232,
+    "inner_margin": 1.8249999999999957,
+    "outer_margin": 1.8135772998356288,
+    "inner_bend": 13.825,
+    "vertical": [
+      5.0,
+      1.0
+    ]
+  },
+  "pitch_span": [
+    53.999996302608565,
+    54.000003963140735
+  ],
+  "pitch_min_radius": 5.302265636752558,
+  "MK4": {
+    "pivot": 74.0,
+    "rays": 93294,
+    "blocks": {},
+    "pairs": 382,
+    "poses": 339,
+    "contacts": {
+      "Tilt pigtail / Pan termination": {
+        "first": [
+          0.0,
+          0.0
+        ],
+        "count": 339
+      }
+    }
+  }
+}

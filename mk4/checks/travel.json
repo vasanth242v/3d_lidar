@@ -1,0 +1,44 @@
+{
+  "MK3 at 120": {
+    "fold_clearance_mm": 15.47725690001135,
+    "at_yaw": -120.0,
+    "terminal": "rotating",
+    "arc_gap": 4.760957186083244,
+    "min_inner_wrap_deg": 93.75,
+    "length_mm": 245.04422698000386
+  },
+  "extension only": {
+    "fold_clearance_mm": 1.1451752238681252,
+    "at_yaw": -180.0,
+    "terminal": "rotating",
+    "arc_gap": 4.760957186083244,
+    "min_inner_wrap_deg": 50.62499999999998,
+    "length_mm": 245.04422698000386
+  },
+  "MK4 at 180": {
+    "fold_clearance_mm": 7.5658770411415865,
+    "at_yaw": -180.0,
+    "terminal": "rotating",
+    "arc_gap": 4.761030944975881,
+    "min_inner_wrap_deg": 30.625000000000004,
+    "length_mm": 222.70401255447644
+  },
+  "MK4 cable only at 200": {
+    "fold_clearance_mm": 2.932027593681453,
+    "at_yaw": -200.0,
+    "terminal": "rotating",
+    "arc_gap": 4.761030944975881,
+    "min_inner_wrap_deg": 16.249999999999982,
+    "length_mm": 222.70401255447644
+  },
+  "guide": {
+    "min_margin": 0.3460390079914142,
+    "radii": [
+      29.0,
+      35.0,
+      41.0
+    ],
+    "floor_clearance": 0.75,
+    "clip_recess": 0.6000000000000014
+  }
+}
