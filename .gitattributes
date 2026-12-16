@@ -1,0 +1,10 @@
+* text=auto eol=lf
+reference/mk2/** -text
+*.blend binary
+*.stl binary
+*.STL binary
+*.SLDPRT binary
+*.png binary
+*.gif binary
+*.jpg binary
+*.pdf binary
